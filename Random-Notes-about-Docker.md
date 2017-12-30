@@ -31,3 +31,8 @@ To learn about tagging in docker
 ```shell
 docker image tag --help
 ```
+
+To push the latest changes of an image to the docker hub
+```shell
+docker image push <docker_username/image_name>
+```
