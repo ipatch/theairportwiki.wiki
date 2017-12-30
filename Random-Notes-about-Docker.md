@@ -36,3 +36,7 @@ To push the latest changes of an image to the docker hub
 ```shell
 docker image push <docker_username/image_name>
 ```
+> Make sure you are logged into the docker hub before pushing changes.
+```shell
+docker login
+```
