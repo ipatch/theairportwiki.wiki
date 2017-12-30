@@ -3,3 +3,8 @@
 /Users/$USER/Library/Containers/
 /Users/$USER/Library/Containers/com.docker.docker/Data/
 ```
+
+Create a docker container based on CentOS 7 and drop-in to a bash prompt.
+```shell
+docker container run --rm -it centos:7 bash
+```
