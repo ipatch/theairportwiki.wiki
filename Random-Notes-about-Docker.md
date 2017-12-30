@@ -21,3 +21,8 @@ Note: docker images do not contain a kernel, kernel modules (device drivers)
 
 Docker images can be found at the below link<br />
 [🐳](hub.docker.com)
+
+To show the history of a docker image
+```shell
+docker history <imageName>
+```
