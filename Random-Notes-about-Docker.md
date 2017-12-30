@@ -9,5 +9,5 @@ Create a docker container based on CentOS 7 and drop-in to a bash prompt.
 docker container run --rm -it centos:7 bash
 ```
 > --rm remove the docker container when it exits.
-> -i interactive
-> -t open a pseudo tty
+> -i interactive<br />
+> -t open a pseudo tty<br />
