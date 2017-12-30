@@ -11,3 +11,8 @@ docker container run --rm -it centos:7 bash
 > --rm remove the docker container when it exits.<br />
 > -i interactive<br />
 > -t open a pseudo tty<br />
+
+To create a bridged docker network
+```shell
+docker network create <networkName>
+```
