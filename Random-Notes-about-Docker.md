@@ -16,3 +16,5 @@ To create a bridged docker network
 ```shell
 docker network create <networkName>
 ```
+
+Note: docker images do not contain a kernel, kernel modules (device drivers)
