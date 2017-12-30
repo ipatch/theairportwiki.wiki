@@ -40,3 +40,6 @@ docker image push <docker_username/image_name>
 ```shell
 docker login
 ```
+
+Note: after logging in with `docker login` the below file is written to store docker hub credentials.
+> /$HOME/$USER/.docker/config.json
