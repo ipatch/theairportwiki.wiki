@@ -26,3 +26,8 @@ To show the history of a docker image
 ```shell
 docker history <imageName>
 ```
+
+To learn about tagging in docker
+```shell
+docker image tag --help
+```
