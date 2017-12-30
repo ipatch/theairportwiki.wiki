@@ -43,3 +43,9 @@ docker login
 
 Note: after logging in with `docker login` the below file is written to store docker hub credentials.
 > /$HOME/$USER/.docker/config.json
+
+To build a custom docker image locally within the current directory
+```shell
+docker image build -t <tag_name> .
+```
+> -t specify a tag name for the current image being built.
