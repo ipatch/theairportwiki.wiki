@@ -49,3 +49,5 @@ To build a custom docker image locally within the current directory
 docker image build -t <tag_name> .
 ```
 > -t specify a tag name for the current image being built.
+
+_To preserve sanity 👩‍⚕️ put the put the things that change the **least at the top** of the Dockerfile, and things that change the **most at the bottom** of the Dockerfile._
