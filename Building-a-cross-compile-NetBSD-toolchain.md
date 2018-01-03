@@ -20,5 +20,7 @@ Once the tools have been built, the userspace can be built with the below comman
 ```
 * Finally, copy all the archives and object files from<br />
 >evbarm/dest/usr/lib/<br />
+
 to
+
 >evbarm/tools/arm--netbsdelf/lib/<br />.
