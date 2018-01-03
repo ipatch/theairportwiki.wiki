@@ -23,4 +23,4 @@ Once the tools have been built, the userspace can be built with the below comman
 
 to
 
->evbarm/tools/arm--netbsdelf/lib/<br />.
+>evbarm/tools/arm--netbsdelf/lib/
