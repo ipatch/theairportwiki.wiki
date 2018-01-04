@@ -28,7 +28,7 @@ Some useful tidbits about the above command,
 
 Once the tools have been built, the userspace can be built with the below command.
 ```shell
-./build.sh 5 -U -u -a arm -m evbarm -D ../../evbarm/dest/ -O ../../evbarm/obj/ -R ../../evbarm/release/ -T ../../evbarm/tools/ tools
+./build.sh -U -u -a arm -m evbarm -D ../../evbarm/dest/ -O ../../evbarm/obj/ -R ../../evbarm/release/ -T ../../evbarm/tools/ tools
 ```
 * Finally, copy all the archives and object files from<br />
 >evbarm/dest/usr/lib/<br />
