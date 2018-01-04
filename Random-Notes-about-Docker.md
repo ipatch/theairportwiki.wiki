@@ -56,3 +56,6 @@ To cleanup unused volumes left behind from Docker containers
 ```shell
 docker volume prune
 ```
+
+>Docker compose comes bundled with the official Docker.app bundle from docker.com
+[💳](https://docs.docker.com/compose/install/)
