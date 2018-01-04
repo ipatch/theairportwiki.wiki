@@ -14,6 +14,18 @@ The below example is for building a toolchain that will compile binaries for ARM
 ```shell
 ./build.sh 5 -U -u -a arm -m evbarm -D ../../evbarm/dest/ -O ../../evbarm/obj/ -R ../../evbarm/release/ -T ../../evbarm/tools/ tools
 ```
+
+Some useful tidbits about the above command,
+* -U Set MKUNPRIVED=yes.
+* -u Set MKUPDATE=yes.
+* -a arch   Set the value of MACHINE_ARCH to arch.
+> ie, -a arm
+* -m Set the value of MACHINE to mach.  All cross builds require -m
+* -D dest Set the value of DESTDIR to dest.
+* -O Create an appropriate transform macro for MAKEOBJDIR that will place the built object files under obj.
+* -R Set the value of RELEASEDIR to rel.
+* -T tools  Set the value of TOOLDIR to tools.
+
 Once the tools have been built, the userspace can be built with the below command.
 ```shell
 ./build.sh 5 -U -u -a arm -m evbarm -D ../../evbarm/dest/ -O ../../evbarm/obj/ -R ../../evbarm/release/ -T ../../evbarm/tools/ tools
