@@ -41,7 +41,7 @@ to
 
 ### Random Notes - In no particular order
 
-To unset a environment variable in BASH
+To unset an environment variable in BASH
 ```shell
 unset <env-var>
 ```
