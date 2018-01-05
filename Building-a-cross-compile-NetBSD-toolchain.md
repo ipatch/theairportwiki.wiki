@@ -68,3 +68,6 @@ To debootstrap a lenny system
 ```shell
 debootstrap --arch amd64 lenny /opt/chroot-lenny http://snapshot.debian.org/archive/debian/20070730T000000Z/
 ```
+```shell
+~~debootstrap --variant=buildd --arch amd64 lenny /opt/chroot/lenny http://archive.debian.org/debian/~~
+```
