@@ -36,3 +36,16 @@ Once the tools have been built, the userspace can be built with the below comman
 to
 
 >evbarm/tools/arm--netbsdelf/lib/
+
+***
+
+### Random Notes - In no particular order
+
+To unset a environment variable in BASH
+```shell
+unset <env-var>
+```
+Example
+```shell
+unset HOST_CC
+```
