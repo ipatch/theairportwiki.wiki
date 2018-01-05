@@ -70,3 +70,5 @@ To debootstrap a lenny system
 ```shell
 debootstrap --variant=buildd --arch amd64 lenny /opt/chroot/lenny http://archive.debian.org/debian/
 ```
+
+Presently, the above command is [yeilding](https://ghostbin.com/paste/hg8hy)
