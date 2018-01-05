@@ -49,3 +49,17 @@ Example
 ```shell
 unset HOST_CC
 ```
+
+To install debootstrap on a Debian system.
+```shell
+apt-get install debootstrap
+```
+
+To search for a particular package on the apt-get registry
+```shell
+apt-cache search <package_name>
+```
+Example
+```shell
+apt-cache search debootstrap
+```
