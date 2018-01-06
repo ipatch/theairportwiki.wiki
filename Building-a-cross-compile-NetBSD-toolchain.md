@@ -65,10 +65,11 @@ apt-cache search debootstrap
 ```
 
 To debootstrap a lenny system
->~~debootstrap --arch amd64 lenny /opt/chroot-lenny http://snapshot.debian.org/archive/debian/20070730T000000Z/~~
-
-```shell
-debootstrap --variant=buildd --arch amd64 lenny /opt/chroot/lenny http://archive.debian.org/debian/
+```diff
+- debootstrap --arch amd64 lenny /opt/chroot-lenny http://snapshot.debian.org/archive/debian/20070730T000000Z/
+- debootstrap --variant=buildd --arch amd64 lenny /opt/chroot/lenny http://archive.debian.org/debian/
 ```
-
 Presently, the above command is [yeilding](https://ghostbin.com/paste/hg8hy)
+```diff
++ debootstrap --no-check-gpg lenny /opt/chroot/lenny http://archive.debian.org/debian
+```
