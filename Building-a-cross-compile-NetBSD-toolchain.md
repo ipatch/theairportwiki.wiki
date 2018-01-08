@@ -75,9 +75,13 @@ Presently, the above command is [yeilding](https://ghostbin.com/paste/hg8hy)
 ```
 
 ---
-To start a docker container, and placed into a `bash` prompt with the container
+To start a docker container, and be placed into a `bash` prompt within the container
 ```fish
 docker run -it --cap-add=SYS_ADMIN -v cross:/opt <hash> /bin/bash
+```
+To find the appropriate <hash> for a particular image you are trying to start / resume a session from,
+ ```fish
+docker images
 ```
 ><hash> is a random string of characters
 > --cap-add=SYS_ADMIN should allow mounting of host file system directories within the chroot env
