@@ -73,3 +73,11 @@ Presently, the above command is [yeilding](https://ghostbin.com/paste/hg8hy)
 ```diff
 + debootstrap --no-check-gpg lenny /opt/chroot/lenny http://archive.debian.org/debian
 ```
+
+---
+To start a docker container, and placed into a `bash` prompt with the container
+```fish
+docker run -it --cap-add=SYS_ADMIN -v cross:/opt <hash> /bin/bash
+```
+><hash> is a random string of characters
+> --cap-add=SYS_ADMIN should allow mounting of host file system directories within the chroot env
