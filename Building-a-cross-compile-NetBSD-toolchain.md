@@ -68,11 +68,13 @@ To debootstrap a lenny system
 ```diff
 - debootstrap --arch amd64 lenny /opt/chroot-lenny http://snapshot.debian.org/archive/debian/20070730T000000Z/
 - debootstrap --variant=buildd --arch amd64 lenny /opt/chroot/lenny http://archive.debian.org/debian/
+- debootstrap --no-check-gpg lenny /opt/chroot/lenny http://archive.debian.org/debian
 ```
 Presently, the above command is [yeilding](https://ghostbin.com/paste/hg8hy)
 ```diff
-+ debootstrap --no-check-gpg lenny /opt/chroot/lenny http://archive.debian.org/debian
++ debootstrap --variant=buildd --no-check-gpg lenny /opt/chroot/lenny http://archive.debian.org/debian
 ```
+> Make sure to add `--variant=buildd` or else tools such as `apt-get` won't be installed.
 
 ---
 To start a docker container, and be placed into a `bash` prompt within the container
