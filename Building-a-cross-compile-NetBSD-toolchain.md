@@ -85,5 +85,5 @@ To find the appropriate \<hash\> for a particular image you are trying to start 
 docker images
 ```
 
-> <hash> is a random string of characters
+> <\hash\> is a random string of characters<br />
 > --cap-add=SYS_ADMIN should allow mounting of host file system directories within the chroot env
