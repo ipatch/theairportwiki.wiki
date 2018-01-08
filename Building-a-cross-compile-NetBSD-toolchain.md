@@ -80,7 +80,7 @@ To start a docker container, and be placed into a `bash` prompt within the conta
 docker run -it --cap-add=SYS_ADMIN -v cross:/opt <hash> /bin/bash
 ```
 
-To find the appropriate <hash> for a particular image you are trying to start / resume a session from,
+To find the appropriate \<hash\> for a particular image you are trying to start / resume a session from,
  ```fish
 docker images
 ```
