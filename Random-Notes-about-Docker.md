@@ -59,3 +59,18 @@ docker volume prune
 
 >Docker compose comes bundled with the official Docker.app bundle from docker.com
 [💳](https://docs.docker.com/compose/install/)
+
+---
+### A simple docker workflow [💳](https://stackoverflow.com/a/19586345/708807)
+First get the <container_id> of the docker container to save.
+```fish
+docker ps -l
+```
+Then commit the changes you have made to the container.
+```fish
+docker commit <container_id> <docker_user_name>/<changes_made>
+```
+Then to load your container with the committed changes
+```fish
+docker run <docker_user_name>/<changes_made>
+```
