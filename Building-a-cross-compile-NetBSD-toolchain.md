@@ -4,6 +4,7 @@
 
 </details>
 
+---
 
 Giving [credit 💳](http://embeddedideation.com/2016/04/24/airport-hacking-update/) where credit is due.
 
