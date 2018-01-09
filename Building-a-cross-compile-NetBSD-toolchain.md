@@ -1,3 +1,10 @@
+**Update January 8 2018**
+<details close>
+<summary>Making progress</summary>
+
+</details>
+
+
 Giving [credit 💳](http://embeddedideation.com/2016/04/24/airport-hacking-update/) where credit is due.
 
 * download from the [NetBSD archives](ftp://ftp.netbsd.org/pub/NetBSD/NetBSD-archive/NetBSD-4.0/source/sets/).<br />
