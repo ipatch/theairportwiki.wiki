@@ -1,7 +1,7 @@
 **Update January 8 2018**
 <details close>
 <summary>Making progress 📸</summary>
-![amd64 tools for netbsd4](https://raw.githubusercontent.com/ipatch/theairportwiki/master/lib/netbsd4-built-tools-for-amd64.png)
+<img src="https://raw.githubusercontent.com/ipatch/theairportwiki/master/lib/netbsd4-built-tools-for-amd64.png" alt="amd64 tools for netbsd4">
 </details>
 
 ---
