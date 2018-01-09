@@ -3,8 +3,8 @@
 <summary>Making progress 📸</summary>
 <img src="https://raw.githubusercontent.com/ipatch/theairportwiki/master/lib/netbsd4-built-tools-for-amd64.png" alt="amd64 tools for netbsd4">
 </details>
-<br />
-***Useful packages to install on the host system `Debian Lenny` before trying to build the NetBSD tools
+
+*** Useful packages to install on the host system `Debian Lenny` before trying to build the NetBSD tools
 ```shell
 apt-get install build-essential flex libncurses-dev ncurses-base zlib1g-dev zlib1g
 ```
