@@ -20,6 +20,15 @@ Giving [credit 💳](http://embeddedideation.com/2016/04/24/airport-hacking-upda
   * [syssrc](ftp://ftp.netbsd.org/pub/NetBSD/NetBSD-archive/NetBSD-4.0/source/sets/syssrc.tgz)<br />
 
 * extract them all
+<details>
+<summary>A little bash magic 🎩</summary>
+```bash
+for file in *.tgz
+do
+    tar xfz $file
+done
+```
+</details>
 * `cd usr/src`
 <br />
 
