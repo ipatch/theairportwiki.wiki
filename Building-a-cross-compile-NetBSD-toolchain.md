@@ -22,13 +22,14 @@ Giving [credit 💳](http://embeddedideation.com/2016/04/24/airport-hacking-upda
 * extract them all
 <details>
 <summary>A little bash magic 🎩</summary>
-```bash
+<pre>
 for file in *.tgz
-do
+  do
     tar xfz $file
 done
-```
+</pre>
 </details>
+
 * `cd usr/src`
 <br />
 
