@@ -74,3 +74,19 @@ Then to load your container with the committed changes
 ```fish
 docker run <docker_user_name>/<changes_made>
 ```
+
+---
+
+To copy some data ie, a file / directory from a docker container to the host OS
+```fish
+docker cp <name_of_docker_container>:/path/to/file /path/on/host/
+```
+> When copying a directory and all files within the directory from a docker container to the host use a trailing `/`
+Example,
+```fish
+docker cp <name_of_docker_container>:/path/to/directory/of/files/ /path/on/host/
+```
+> To find the name of a docker container
+```fish
+docker ps -a
+```
