@@ -62,7 +62,7 @@ To lock the topic
 ```
 To switch to "moderated" channel mode
 ```irc
-/mode #wikimedia +m
+/mode #theairportwiki +m
 ```
 To voice a user in moderated channel mode
 ```irc
