@@ -14,3 +14,10 @@ apt-get update; apt-get install -t lenny-backports git-core --no-install-recomme
 ```
 
 Without going through the above mentioned steps you'll have a helluvah time trying to clone a git repo from within a docker container running Debian Lenny.
+
+---
+
+To print a list of remote branches for a checked out repository
+```fish
+git remote-ls
+```
