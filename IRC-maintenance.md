@@ -90,3 +90,8 @@ To revoke a user's access to a channel
 ```
 Credit [💳](https://meta.wikimedia.org/wiki/IRC/Instructions)
 
+---
+To set or change the topic for a channel
+```irc
+/topic #theairportwiki "My super fancy topic"
+```
