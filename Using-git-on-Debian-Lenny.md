@@ -21,3 +21,7 @@ To print a list of remote branches for a checked out repository
 ```fish
 git ls-remote
 ```
+To checkout a remote branch in the list
+```fish
+git checkout <name-of-remote-branch>
+```
