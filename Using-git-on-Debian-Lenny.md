@@ -1,6 +1,6 @@
 So apparently using git and trying to clone a github repo within a docker container is a little more convoluted than I had originally thought.
 
-[💳](https://gist.github.com/dolmen/3226067)
+[💳](https://gist.github.com/dolmen/3226067)<br />
 Edit `sources.list`
 ```fish
 vim /etc/apt/sources.list
