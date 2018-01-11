@@ -6,7 +6,7 @@
 
 ###### Useful packages to install on the host system `Debian Lenny` before trying to build the NetBSD tools
 ```shell
-apt-get install build-essential flex libncurses-dev ncurses-base zlib1g-dev zlib1g
+apt-get install build-essential flex libncurses-dev ncurses-base zlib1g-dev zlib1g git-core
 ```
 
 ---
