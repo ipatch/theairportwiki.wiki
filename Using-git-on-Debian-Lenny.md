@@ -5,8 +5,10 @@ Edit `sources.list`
 ```fish
 vim /etc/apt/sources.list
 ```
-Add the below line,
-> deb http://archive.debian.org/debian-backports  lenny-backports  main
+Add the below line to `/etc/apt/sources.list`
+```
+deb http://archive.debian.org/debian-backports  lenny-backports  main
+```
 ```fish
 apt-get update; apt-get install -t lenny-backports git-core --no-install-recommends;
 ```
