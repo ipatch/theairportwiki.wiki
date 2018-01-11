@@ -1,0 +1,1 @@
+To reach out and discuss all things AirPort related, there is a small group of us chilling in #theairportwiki on irc.freenode.net 💻
