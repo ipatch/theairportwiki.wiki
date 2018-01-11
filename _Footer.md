@@ -1,3 +1,3 @@
 <p align="center">
-**#theairportwiki** on freenode.net
+<strong>#theairportwiki</strong> on freenode.net
 </p>
