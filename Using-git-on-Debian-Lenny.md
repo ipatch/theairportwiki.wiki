@@ -19,5 +19,5 @@ Without going through the above mentioned steps you'll have a helluvah time tryi
 
 To print a list of remote branches for a checked out repository
 ```fish
-git remote-ls
+git ls-remote
 ```
