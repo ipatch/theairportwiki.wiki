@@ -1,0 +1,14 @@
+So apparently using git and trying to clone a github repo within a docker container is a little more convoluted than I had originally thought.
+
+[💳](https://gist.github.com/dolmen/3226067)
+Edit `sources.list`
+```fish
+vim /etc/apt/sources.list
+```
+Add the below line,
+> deb http://archive.debian.org/debian-backports  lenny-backports  main
+```fish
+apt-get update; apt-get install -t lenny-backports git-core --no-install-recommends;
+```
+
+Without going through the above mentioned steps you'll have a helluvah time trying to clone a git repo from within a docker container running Debian Lenny.
