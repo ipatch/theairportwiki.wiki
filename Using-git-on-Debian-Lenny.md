@@ -25,3 +25,10 @@ To checkout a remote branch in the list
 ```fish
 git checkout <name-of-remote-branch>
 ```
+
+---
+
+To set the timezone for Debian Lenny
+```fish
+dpkg-reconfigure tzdata
+```
