@@ -32,3 +32,10 @@ To set the timezone for Debian Lenny
 ```fish
 dpkg-reconfigure tzdata
 ```
+
+---
+
+To display the package version number of all packages currently installed on the system
+```fish
+dpkg-query -l
+```
