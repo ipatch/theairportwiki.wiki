@@ -114,4 +114,5 @@ docker images
 > --cap-add=SYS_ADMIN should allow mounting of host file system directories within the chroot env
 ---
 ### Useful Links 🔗
-[Running ARM in Big Endian Mode](https://www.netbsd.org/gallery/presentations/martin/asiabsdcon2015/slides/index.html#/)
+[Running ARM in Big Endian Mode](https://www.netbsd.org/gallery/presentations/martin/asiabsdcon2015/slides/index.html#/)<br />
+To properly build a NetBSD binary using the NetBSD infrastructure on Linux host, see [🙈](https://stackoverflow.com/a/34914288/708807)
