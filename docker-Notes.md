@@ -90,4 +90,7 @@ docker cp <name_of_docker_container>:/path/to/directory/of/files/ /path/on/host/
 ```fish
 docker ps -a
 ```
-Useful link about transferring files to, from, and between containers, [🔗](https://medium.com/@gchudnov/copying-data-between-docker-containers-26890935da3f)
+---
+### Useful Links
+  * Useful link about transferring files to, from, and between containers, [🔗](https://medium.com/@gchudnov/copying-data-between-docker-containers-26890935da3f)
+  * [Acquiring build time dependencies for Alpine Linux](https://stackoverflow.com/a/42366740/708807)
