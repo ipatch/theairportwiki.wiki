@@ -49,6 +49,6 @@ Example,
 dpkg -S stdio.h
 ```
 Output
-> libc6-dev: /usr/include/stdio.h
-> libc6-dev: /usr/include/bits/stdio.h
-> perl: /usr/lib/perl/5.6.0/CORE/nostdio.h
+> libc6-dev: /usr/include/stdio.h<br />
+> libc6-dev: /usr/include/bits/stdio.h<br />
+> perl: /usr/lib/perl/5.6.0/CORE/nostdio.h<br />
