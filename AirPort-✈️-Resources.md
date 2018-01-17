@@ -4,3 +4,6 @@
 ---
 ### Official Documentation for working with AirPort Devices
 * [How to reset your AirPort base station](https://support.apple.com/en-us/HT201945)
+---
+### [@0x56](https://twitter.com/0x56) work
+* [First blog post describing the disassembly of the AirPort Express](http://embeddedideation.com/2014/03/dissecting-the-airport-express/)
