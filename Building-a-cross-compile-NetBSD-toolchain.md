@@ -118,3 +118,4 @@ docker images
   * To properly build a NetBSD binary using the NetBSD infrastructure on Linux host, see [🙈](https://stackoverflow.com/a/34914288/708807)
   * The FreeBSD manual page for crunchgen, see [🙈](https://www.freebsd.org/cgi/man.cgi?query=crunchgen&sektion=1)
   * [Building a Cross Compile toolchain in GNU/Linux for FreeBSD](http://marcelog.github.io/articles/cross_freebsd_compiler_in_linux.html)
+  * [Crosscompiling NetBSD with `build.sh` - Official](https://www.netbsd.org/docs/guide/en/chap-build.html)
