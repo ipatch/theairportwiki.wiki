@@ -44,3 +44,11 @@ To find the package that provides a particular ".h" file
 ```fish
 dpkg -S <name_of_h_file.h>
 ```
+Example,
+```fish
+dpkg -S stdio.h
+```
+Output
+> libc6-dev: /usr/include/stdio.h
+> libc6-dev: /usr/include/bits/stdio.h
+> perl: /usr/lib/perl/5.6.0/CORE/nostdio.h
