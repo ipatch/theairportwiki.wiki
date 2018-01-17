@@ -7,3 +7,4 @@
   * [Legacy thread on openwrt.org](https://forum.openwrt.org/viewtopic.php?id=49161)
   * [StackExchange QnA about using GDB](https://reverseengineering.stackexchange.com/questions/1935)
   * [shairport](https://github.com/abrasive/shairport)
+  * [Reversing and exploiting an Apple firmware update](https://www.blackhat.com/presentations/bh-usa-09/CHEN/BHUSA09-Chen-RevAppleFirm-PAPER.pdf)
