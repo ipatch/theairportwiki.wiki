@@ -3,3 +3,4 @@
 ---
 ### Useful Links
   * [The story 📖 of Hello World](http://www.lisha.ufsc.br/teaching/os/exercise/hello.html)
+  * [Question about dumping the contents of flash using a Bus Pirate](http://dangerousprototypes.com/forum/viewtopic.php?f=4&t=6205)
