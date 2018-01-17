@@ -39,3 +39,8 @@ To display the package version number of all packages currently installed on the
 ```fish
 dpkg-query -l
 ```
+---
+To find the package that provides a particular ".h" file
+```fish
+dpkg -S <name_of_h_file.h>
+```
