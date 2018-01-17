@@ -6,3 +6,4 @@
   * [Question about dumping the contents of flash using a Bus Pirate](http://dangerousprototypes.com/forum/viewtopic.php?f=4&t=6205)
   * [Legacy thread on openwrt.org](https://forum.openwrt.org/viewtopic.php?id=49161)
   * [StackExchange QnA about using GDB](https://reverseengineering.stackexchange.com/questions/1935)
+  * [shairport](https://github.com/abrasive/shairport)
