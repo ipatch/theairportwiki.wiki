@@ -1,2 +1,5 @@
 ### Articles I'd like to read when I get a chance ❓
 - [ ] [ps4 crash dump](https://fail0verflow.com/blog/2017/ps4-crashdump-dump/?t=1&cn=ZmxleGlibGVfcmVjcw%3D%3D&refsrc=email&iid=4a69982c3e734bcbb8dd43770fd87def&uid=193936007&nid=244+276893704)
+---
+### Useful Links
+  * [The story 📖 of Hello World](http://www.lisha.ufsc.br/teaching/os/exercise/hello.html)
