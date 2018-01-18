@@ -33,4 +33,7 @@
 ### NetBSD
   * [NetBSD The first steps](https://www.netbsd.org/docs/guide/en/chap-boot.html)
   * []()
+### Endianness
+  * [Endianness](http://www.yolinux.com/TUTORIALS/Endian-Byte-Order.html)
+
 
