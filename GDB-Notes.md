@@ -1,3 +1,4 @@
 ### Useful Links
   * [Sourceware wiki covering GDB](http://sourceware.org/gdb/wiki/)
   * [Porting GDB to a new platform / arch](http://www.embecosm.com/appnotes/ean3/embecosm-howto-gdb-porting-ean3-issue-2.html)
+  * [How To Cross Compile GDB and Run in Embedded System](http://cawanblog.blogspot.com/2012/11/how-to-cross-compile-gdb-and-run-in.html)
