@@ -110,6 +110,11 @@ To find the appropriate \<hash\> for a particular image you are trying to start 
 docker images
 ```
 
+To build the NetBSD userland libraries / components for Big Endian ARM
+```fish
+./build.sh -U -u -m evbarm -a armeb release
+```
+
 > \<hash\> is a random string of characters<br />
 > --cap-add=SYS_ADMIN should allow mounting of host file system directories within the chroot env
 ---
