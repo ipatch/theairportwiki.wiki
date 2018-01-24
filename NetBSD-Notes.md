@@ -7,7 +7,13 @@ To restart networking in NetBSD 4.0
 ```
 
 ## Useful commands for learning about a particular system
-To determine the Hardware Type/platform
+
+To display the architecture and endianess of the system
+```fish
+uname -mrps
+```
+
+To determine the hardware type / platform
 ```fish
 uname -m
 ```
