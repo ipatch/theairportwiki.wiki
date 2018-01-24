@@ -5,6 +5,14 @@ To restart networking in NetBSD 4.0
 ```fish
 /etc/rc.d/network restart
 ```
+To find the PID of a process by its name
+```fish
+ps -ef | grep -i airport
+```
+To show the list of open files by a process
+```fish
+lsof -p <PID>
+```
 
 ## Useful commands for learning about a particular system
 
