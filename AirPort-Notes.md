@@ -9,3 +9,10 @@ The AirPort Firmware is downloaded to the system in the below location
 /Users/$USER/Library/Application Support/Apple/AirPort/Firmware/
 ```
 > ⚠️ The firmware file may no longer be stored at the above location using a recent version of _AirPort Utility_
+
+## AirPort Hardware - Time Capsule
+* CPU - Marvell Kirkwood 88F6281 _88F6-B1A2_
+  * Specs
+    * 256KB L2 cache which operates at 400MHz
+    * speed - 1.2GHz
+  
