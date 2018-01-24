@@ -1,4 +1,6 @@
 ## Administration
+  * [NetBSD - post install setup - Official](https://www.netbsd.org/docs/guide/en/chap-boot.html)
+
 To restart networking in NetBSD 4.0
 ```fish
 /etc/rc.d/network restart
@@ -20,6 +22,12 @@ uname -r
 To determine the last time a $USER logged into a system
 ```fish
 last <user_name>
+```
+
+## QEMU
+To get launch a NetBSD 4.0 VM with networking
+```fish
+qemu-system-x86_64 -m 512 VM/netbsd4.0 -net user -net nic,model=ne2k_pci &
 ```
 
 ## TODO
