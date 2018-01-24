@@ -95,3 +95,7 @@ To set or change the topic for a channel
 ```irc
 /topic #theairportwiki "My super fancy topic"
 ```
+
+## Useful Links 🔗
+  * [freenode channel logs](http://irc.netsplit.de/channels/?net=freenode)
+
