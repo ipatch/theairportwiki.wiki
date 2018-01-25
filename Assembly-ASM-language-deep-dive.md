@@ -32,7 +32,7 @@
 > ⚠️ Linux kernel > 2.6 virtual memory space is randomized to thwart various attacks that rely on hard coded memory address space.
 
 ### The Stack
-* **Stack** - a LIFO _Last in First Out_ and is addresses memory from high to low.
+* **Stack** - a LIFO _Last in First Out_ data structure used for short-term storage and addresses memory from high to low.
 * **PUSH** - pushes a value onto the stack.
 * **POP** - removes the top most value from the stack.
 
