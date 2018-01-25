@@ -19,3 +19,7 @@ The AirPort Firmware is downloaded to the system in the below location
 ## AirPort Hardware - AirPort Express
 > To persist a file on the Airport Express after reboots store in `/mnt/Flash`<br />
 > the difference between `mips` and `mipsel` is that `mipsel` is for little endian processors
+
+## AirPort Extreme _3G / 3rd Generation_
+* CPU - 88F5 - BF02
+> It is based on the Marvell Feroceon CPU core, which is compliant with the ARMv5TE
