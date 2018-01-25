@@ -8,9 +8,10 @@
 source code -> compiler -> object files -> linker -> binary
 
 ## Structure of a binary
-There are three types of _segments_
+There are three types of _segments_ -  is used for initialized data.
+
 * .text 
-* .bss
+* .bss _block sorted by symbol_ - uninitialized data
 * .data
 ### Definitions
 * .text - is mapped as read-only.
