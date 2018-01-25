@@ -1,7 +1,9 @@
 ## General CS Knowledge
 **1** - represents the presence of a voltage in a circuit<br />
 **0** - represents the lack of a voltage in a circuit
-> binary - is a base-2
+> binary - is a base-2 numeral system.<br />
+
+> Fun Fact 01 - All **odd** numbers have the lowest bit set to _1_
 ### Overview of how a binary is constructed
 source code -> compiler -> object files -> linker -> binary
 
