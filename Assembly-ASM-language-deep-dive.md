@@ -36,6 +36,9 @@
 * **PUSH** - pushes a value onto the stack.
 * **POP** - removes the top most value from the stack.
 
+### The Heap
+* **heap** - is a managed memory region that allows for the dynamic allocation of variable-sized blocks of memory at run-time.
+
 ## Binary
 * **.text** - contains the actual program code.
 
