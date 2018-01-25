@@ -1,6 +1,9 @@
 ## Notes
 * _CPU_  _Memory_  _I/O_ all talk to each other via a system bus.
+* One of the main purposes for the assembly language is to provide mnemonic instructions for machine code.
+* ⚠️ It is to my understanding CPU's operate using a base-2 numerical system, whereas physical memory _RAM_ operates using a base-16 numerical system.
 
+## CPU components
 * CPU - consists of 4 components
   * **Control Unit** - Retrieve / Decode instructions and Retrieve / Store data in memory.
   * **Execution Unit** - Actual execution of instruction happens here.
@@ -16,6 +19,8 @@
   4. control register
 > Having a solid understanding of how the **EIP** operates is essential
   * **ESP** - always points to the top of the stack.
+> Fun fact 11 - register names start with _%_
+
 
 ## Virtual Memory Model
 > Every process is unaware of other processes running on the system, ie, runs in isolation.
