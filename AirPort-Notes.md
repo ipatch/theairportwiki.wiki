@@ -16,3 +16,5 @@ The AirPort Firmware is downloaded to the system in the below location
     * 256KB L2 cache which operates at 400MHz
     * speed - 1.2GHz
   
+## AirPort Hardware - AirPort Express
+> To persist a file on the Airport Express after reboots store in `/mnt/Flash`
