@@ -14,6 +14,8 @@
 
 * CPU - _Registers_ there are 4 types
   1. general purpose registers
+    * CPU consists of 8 general purpose registers
+      * EAX, EBX, ECX, EDX, ESI, EDI, EBP, and ESP
   2. segment registers
   3. instruction pointer register
   4. control register
