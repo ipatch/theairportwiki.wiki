@@ -60,13 +60,11 @@ ASLR - Address Space Layout Randomization
 * ATT: source -> destination
 
 ### Examples
-_movl %eax, location_ - moves data into a memory location
-_movl location, %ebx_ - moves data into a register
+* _movl %eax, location_ - moves data into a memory location
+* _movl location, %ebx_ - moves data into a register
 * Placing the **$** sign before a label name takes the memory address of the variable and not the value.
-### Example
+#### Example
 _movl $location, %edi_
-
-
 
 * Instructions
   * **NOP** _Null Operation_ - in Intel architecture is one byte long and translates to **0x90** in machine code.
