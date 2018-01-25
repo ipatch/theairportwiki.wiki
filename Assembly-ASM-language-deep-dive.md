@@ -1,0 +1,80 @@
+## Notes
+* _CPU_  _Memory_  _I/O_ all talk to each other via a system bus.
+
+* CPU - consists of 4 components
+  * **Control Unit** - Retrieve / Decode instructions and Retrieve / Store data in memory.
+  * **Execution Unit** - Actual execution of instruction happens here.
+  * **Registers** - Internal memory locations used as _variables_
+  * **Flags** - Used to indicate various _events_ when execution is happening.
+
+> CPU requires some sort of internal memory location in order to perform calculations.
+
+* CPU - _Registers_ there are 4 types
+  1. general purpose registers
+  2. segment registers
+  3. instruction pointer register
+  4. control register
+> Having a solid understanding of how the **EIP** operates is essential
+  * **ESP** - always points to the top of the stack.
+
+## Virtual Memory Model
+> Every process is unaware of other processes running on the system, ie, runs in isolation.
+* **analoc** - refers to pointer in the _virtual memory space_ located in the heap.
+
+### Virtual Memory Space - Linux 2.4 - 2.6
+* **/proc** - directory that holds various run-time information about the system.
+* **cat /proc/PID/maps** - shows the memory map of the program.
+> ⚠️ Linux kernel > 2.6 virtual memory space is randomized to thwart various attacks that rely on hard coded memory address space.
+
+### The Stack
+* **Stack** - a LIFO _Last in First Out_ and is addresses memory from high to low.
+* **PUSH** - pushes a value onto the stack.
+* **POP** - removes the top most value from the stack.
+
+## Binary
+* **.text** - contains the actual program code.
+
+## System Calls
+### A list of Linux system calls can be found at the below location
+```fish
+/usr/include/asm/unistd.h
+```
+> This is does not apply to macOS ☹️
+### A list macOS sys calls are stored in the below location
+/usr/include/unistd.h
+
+### Notable sys calls include
+* exit()
+* read()
+* write()
+> System calls are invoked by processes using a software interrupt - _INT 0x80_
+
+### To pass arguments to system calls
+* EAX - System Call number
+* EBX - first argument
+* ECX - second argument
+* EDX - third argument
+* ESI - fourth argument
+* EDI - fifth argument
+
+## Assembly language Data Types in **.DATA** segment
+* .byte - 1 byte
+* .ascii - string
+* .asciz - Null terminated string
+* .int - 32 bit integer
+* .short - 16 bit integer
+* .float - Single precision floating point number
+* .double - Double precision floating point number
+
+## Assembly language data types in **.BSS** segment
+* .comm - declares common memory area
+* .lcomm - declares local common memory area
+
+## Assembly language instruction example
+```asm
+movl %eax, %ebx
+```
+> The above example moves a 32 bit value from register %eax to register %ebx
+
+## Useful Links
+[Security Tube - Assembly Primer For Hackers](http://www.securitytube.net/video/208)
