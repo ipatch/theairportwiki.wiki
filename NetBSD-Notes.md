@@ -13,6 +13,11 @@ To show the list of open files by a process
 ```fish
 lsof -p <PID>
 ```
+To create a user account with the following command
+```fish
+useradd -m -G wheel steve
+```
+
 
 ## Useful commands for learning about a particular system
 
