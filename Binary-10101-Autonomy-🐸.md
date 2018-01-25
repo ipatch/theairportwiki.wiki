@@ -9,3 +9,6 @@ There are three types of _segments_
 * .bss - contains uninitialized data
 * .data - contains static initialized data.
 * .text - holds the program instructions.
+
+## The Stack
+* stack - the stack is a contiguous area of physical memory 
