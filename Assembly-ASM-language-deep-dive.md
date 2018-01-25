@@ -16,6 +16,7 @@
   1. general purpose registers
     * CPU consists of 8 general purpose registers
       * EAX, EBX, ECX, EDX, ESI, EDI, EBP, and ESP
+        * ECX - dictates how many times a loop is run.
   2. segment registers
   3. instruction pointer register
   4. control register
