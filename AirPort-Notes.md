@@ -17,4 +17,5 @@ The AirPort Firmware is downloaded to the system in the below location
     * speed - 1.2GHz
   
 ## AirPort Hardware - AirPort Express
-> To persist a file on the Airport Express after reboots store in `/mnt/Flash`
+> To persist a file on the Airport Express after reboots store in `/mnt/Flash`<br />
+> the difference between `mips` and `mipsel` is that `mipsel` is for little endian processors
