@@ -2,4 +2,4 @@
 <strong>#theairportwiki</strong> on freenode.net
 </p>
 
-If you find any of this info helpful in your journey 🏍 click that 👆 ⭐️ star button.  It sure makes me feel warm and fuzzy 🐻 on the inside.
+If you find any of this info helpful on your journey 🏍 click that 👆 ⭐️ star button.  It sure makes me feel warm and fuzzy 🐻 on the inside.
