@@ -76,5 +76,19 @@ movl %eax, %ebx
 ```
 > The above example moves a 32 bit value from register %eax to register %ebx
 
+## Comparison of Jump operations
+| ASM mnemonic | English            | ❓   |
+| ------------ |:------------------:| ----:|
+| je           | jump if equal      | zf=1 |
+| jne          | jump if not equal  | zf=0 |
+| jz           | jump if zero       | zf=1 |
+| jnz          | jump if not zero   | zf=0 |
+| jg           | jump if greater    | zf=0 & sf=of |
+| jge          | jump if greater or equal | sf=of |
+| jng          | jump if not greater | zf=1 | sf (not equal)of |
+| jnge         | jump if not greater or equals | f(not equal)of |
+| jl           | jump if less       | sf(not equal)of |
+
+
 ## Useful Links
 [Security Tube - Assembly Primer For Hackers](http://www.securitytube.net/video/208)
