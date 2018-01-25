@@ -1,6 +1,7 @@
 ## General CS Knowledge
 **1** - represents the presence of a voltage in a circuit<br />
 **0** - represents the lack of a voltage in a circuit
+> binary - is a base-2
 ### Overview of how a binary is constructed
 source code -> compiler -> object files -> linker -> binary
 
