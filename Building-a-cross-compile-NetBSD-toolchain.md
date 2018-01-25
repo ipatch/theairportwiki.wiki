@@ -1,3 +1,10 @@
+## Building a cross compile toolchain for MIPS Big Endian
+```fish
+./build.sh -a mipseb -m evbmips -j8 tools
+./build.sh -a mipseb -m evbmips -j8 distribution
+```
+
+
 **Update January 8 2018**
 <details close>
 <summary>Making progress 📸</summary>
