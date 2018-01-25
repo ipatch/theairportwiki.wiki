@@ -17,13 +17,13 @@ There are three types of _segments_
 * .text - holds the program instructions.
 
 ## The Stack
-stack - the stack is a contiguous area of physical memory for storing various parts of a binary.<br />
-stack frame - a place on the stack that stores each **function** of a program.
-top of the stack - is lowest numerical address
-strings - variables defined with **string** are stored in global variables not the stack
-POP - take whatever’s on the stack and put it into a register.
-CALL - pushes the next instruction on the stack, changing the value stored in EIP
-MOV - move from register to register, and register to memory, and memory to register
+* stack - the stack is a contiguous area of physical memory for storing various parts of a binary.<br />
+* stack frame - a place on the stack that stores each **function** of a program.
+* top of the stack - is lowest numerical address
+* strings - variables defined with **string** are stored in global variables not the stack
+* POP - take whatever’s on the stack and put it into a register.
+* CALL - pushes the next instruction on the stack, changing the value stored in EIP
+* MOV - move from register to register, and register to memory, and memory to register
 
 ## CPU
 * Registers
