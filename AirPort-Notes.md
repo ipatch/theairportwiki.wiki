@@ -12,6 +12,9 @@ The AirPort Firmware is downloaded to the system in the below location
 
 ### AirPort Utility
 > Airport Utility chooses a random port upon establishing a connection to an AirPort device.
+### AirPort Base Station Agent
+The above mentioned app can be found in below location.
+> /System/Library/CoreServices/AirPort Base Station Agent.app
 
 ## AirPort Hardware - Time Capsule
 * CPU - Marvell Kirkwood 88F6281 _88F6-B1A2_
