@@ -77,6 +77,7 @@ docker run <docker_user_name>/<changes_made>
 Current command to launch docker image / container
 ```fish
 docker run -it -v cross:/opt ipatch/debian-lenny-netbsd-git-tmux-jan26-remix /bin/bash
+```
 ---
 
 To copy some data ie, a file / directory from a docker container to the host OS
