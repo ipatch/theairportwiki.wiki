@@ -29,3 +29,7 @@ The above mentioned app can be found in below location.
 ## AirPort Extreme _3G / 3rd Generation_
 * CPU - 88F5 - BF02
 > It is based on the Marvell Feroceon CPU core, which is compliant with the ARMv5TE
+
+## Useful Links
+* [mounting a Time Capsule & backing up with rsync](http://derekdevries.com/2008/04/05/syncing-to-time-capsule-from-terminal/)
+ 
