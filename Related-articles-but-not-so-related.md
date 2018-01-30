@@ -7,14 +7,15 @@
 ### Useful Links
   * [The story 📖 of Hello World](http://www.lisha.ufsc.br/teaching/os/exercise/hello.html)
   * [Question about dumping the contents of flash using a Bus Pirate](http://dangerousprototypes.com/forum/viewtopic.php?f=4&t=6205)
-  * [Legacy thread on openwrt.org](https://forum.openwrt.org/viewtopic.php?id=49161)
-  * [StackExchange QnA about using GDB](https://reverseengineering.stackexchange.com/questions/1935)
-  * [shairport](https://github.com/abrasive/shairport)
-  * [Reversing and exploiting an Apple firmware update](https://www.blackhat.com/presentations/bh-usa-09/CHEN/BHUSA09-Chen-RevAppleFirm-PAPER.pdf)
-  * [Cycript Tricks](http://iphonedevwiki.net/index.php/Cycript_Tricks)
-  * [Embedded Linux Wiki](https://elinux.org/Main_Page)
-  * [flashrom](https://www.flashrom.org/Flashrom)
-  * [Linux memory analysis tools](https://www.cyberciti.biz/programming/linux-memory-forensics-analysis-tools/)
+* [Legacy thread on openwrt.org](https://forum.openwrt.org/viewtopic.php?id=49161)
+* [StackExchange QnA about using GDB](https://reverseengineering.stackexchange.com/questions/1935)
+* [shairport](https://github.com/abrasive/shairport)
+* [Reversing and exploiting an Apple firmware update](https://www.blackhat.com/presentations/bh-usa-09/CHEN/BHUSA09-Chen-RevAppleFirm-PAPER.pdf)
+* [Cycript Tricks](http://iphonedevwiki.net/index.php/Cycript_Tricks)
+* [Embedded Linux Wiki](https://elinux.org/Main_Page)
+* [flashrom](https://www.flashrom.org/Flashrom)
+* [Linux memory analysis tools](https://www.cyberciti.biz/programming/linux-memory-forensics-analysis-tools/)
+* [Unicorn - CPU emulator](http://www.unicorn-engine.org/)
 
 ### Bus Pirate
   * [Pirate-Loader console upgrade application](http://dangerousprototypes.com/docs/Pirate-Loader_console_upgrade_application_(Linux,_Mac,_Windows))
