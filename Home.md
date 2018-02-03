@@ -5,4 +5,4 @@ _**Note**_ I'm in the process of moving bits and pieces from the old / legacy me
 
 ![stay frosty](https://media.giphy.com/media/SAyTeokg65jPy/giphy.gif)
 
-"stay frosty"
+> stay frosty
