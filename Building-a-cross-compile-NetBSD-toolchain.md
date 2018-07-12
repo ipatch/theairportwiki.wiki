@@ -79,7 +79,8 @@ To unset an environment variable in BASH
 unset <env-var>
 ```
 
-Example
+**Ex**
+
 ```shell
 unset HOST_CC
 ```
@@ -96,7 +97,7 @@ To search for a particular package on the apt-get registry
 apt-cache search <package_name>
 ```
 
-Example
+**Ex**
 
 ```shell
 apt-cache search debootstrap
