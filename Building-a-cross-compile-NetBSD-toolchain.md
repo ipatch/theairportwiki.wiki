@@ -1,3 +1,14 @@
+<a href="contents"></a>
+
+## Contents
+- [Building a cross compile toolchain for MIPS BE](#build-cc-toolchain-for-mips-be)
+- [Useful packages to install on the host system `Debian Lenny` before trying to build the NetBSD tools](#debian-lenny-build-netbsd-tools)
+- [Random Notes](#random-notes)
+- [Useful Links](#useful-links)
+- [TODOs](#todos)
+
+<a href="build-cc-toolchain-for-mips-be"></a>
+
 ## Building a cross compile toolchain for MIPS Big Endian
 
 ```fish
@@ -5,16 +16,17 @@
 ./build.sh -a mipseb -m evbmips -j8 distribution
 ```
 
-
 **Update January 8 2018**
 <details close>
 <summary>Making progress 📸</summary>
 <img src="https://raw.githubusercontent.com/wiki/ipatch/theairportwiki/lib/netbsd4-built-tools-for-amd64.png" alt="amd64 tools for netbsd4">
 </details>
 
-###### Useful packages to install on the host system `Debian Lenny` before trying to build the NetBSD tools
+<a href="debian-lenny-build-netbsd-tools"></a>
 
-```shell
+## Useful packages to install on the host system `Debian Lenny` before trying to build the NetBSD tools
+
+```
 apt-get install build-essential flex libncurses-dev ncurses-base zlib1g-dev zlib1g git-core
 ```
 
@@ -22,13 +34,13 @@ apt-get install build-essential flex libncurses-dev ncurses-base zlib1g-dev zlib
 
 Giving [credit 💳](http://embeddedideation.com/2016/04/24/airport-hacking-update/) where credit is due.
 
-* download from the [NetBSD archives](ftp://ftp.netbsd.org/pub/NetBSD/NetBSD-archive/NetBSD-4.0/source/sets/).<br />
-  * [gnusrc](ftp://ftp.netbsd.org/pub/NetBSD/NetBSD-archive/NetBSD-4.0/source/sets/gnusrc.tgz)<br />
-  * [sharesrc](ftp://ftp.netbsd.org/pub/NetBSD/NetBSD-archive/NetBSD-4.0/source/sets/sharesrc.tgz)<br />
-  * [src](ftp://ftp.netbsd.org/pub/NetBSD/NetBSD-archive/NetBSD-4.0/source/sets/src.tgz)<br />
-  * [syssrc](ftp://ftp.netbsd.org/pub/NetBSD/NetBSD-archive/NetBSD-4.0/source/sets/syssrc.tgz)<br />
+- download from the [NetBSD archives](ftp://ftp.netbsd.org/pub/NetBSD/NetBSD-archive/NetBSD-4.0/source/sets/).
+- [gnusrc](ftp://ftp.netbsd.org/pub/NetBSD/NetBSD-archive/NetBSD-4.0/source/sets/gnusrc.tgz)
+- [sharesrc](ftp://ftp.netbsd.org/pub/NetBSD/NetBSD-archive/NetBSD-4.0/source/sets/sharesrc.tgz)
+- [src](ftp://ftp.netbsd.org/pub/NetBSD/NetBSD-archive/NetBSD-4.0/source/sets/src.tgz)
+- [syssrc](ftp://ftp.netbsd.org/pub/NetBSD/NetBSD-archive/NetBSD-4.0/source/sets/syssrc.tgz)
 
-* extract them all
+- extract them all
 <details>
 <summary>A little bash magic 🎩</summary>
 <pre>
@@ -39,37 +51,40 @@ done
 </pre>
 </details>
 
-* `cd usr/src`
+- `cd usr/src`
 
 The below example is for building a toolchain that will compile binaries for ARM little endian.
 
-```shell
+```
 ./build.sh -U -u -a arm -m evbarm -D ../../evbarm/dest/ -O ../../evbarm/obj/ -R ../../evbarm/release/ -T ../../evbarm/tools/ tools
 ```
 
 Some useful tidbits about the above command,
-* -U Set MKUNPRIVED=yes.
-* -u Set MKUPDATE=yes.
-* -a arch   Set the value of MACHINE_ARCH to arch.
+- -U Set MKUNPRIVED=yes.
+- -u Set MKUPDATE=yes.
+- -a arch   Set the value of MACHINE_ARCH to arch.
 > ie, -a arm
-* -m Set the value of MACHINE to mach.  All cross builds require -m
-* -D dest Set the value of DESTDIR to dest.
-* -O Create an appropriate transform macro for MAKEOBJDIR that will place the built object files under obj.
-* -R Set the value of RELEASEDIR to rel.
-* -T tools  Set the value of TOOLDIR to tools.
+- -m Set the value of MACHINE to mach.  All cross builds require -m
+- -D dest Set the value of DESTDIR to dest.
+- -O Create an appropriate transform macro for MAKEOBJDIR that will place the built object files under obj.
+- -R Set the value of RELEASEDIR to rel.
+- -T tools  Set the value of TOOLDIR to tools.
 
 Once the tools have been built, the userspace can be built with the below command.
 
-```shell
+```
 ./build.sh -U -u -a arm -m evbarm -D ../../evbarm/dest/ -O ../../evbarm/obj/ -R ../../evbarm/release/ -T ../../evbarm/tools/ release
 ```
 
-* Finally, copy all the archives and object files from<br />
+- Finally, copy all the archives and object files from<br />
+
 >evbarm/dest/usr/lib/<br />
 
 to
 
->evbarm/tools/arm--netbsdelf/lib/
+> evbarm/tools/arm--netbsdelf/lib/
+
+<a href="random-notes"></a>
 
 ## Random Notes - In no particular order
 
@@ -136,6 +151,8 @@ To build the NetBSD userland libraries / components for Big Endian ARM
 > _hash_ is a random string of characters<br />
 > --cap-add=SYS_ADMIN should allow mounting of host file system directories within the chroot env
 
+<a href="useful-links"></a>
+
 ## Useful Links 🔗
   * [Running ARM in Big Endian Mode](https://www.netbsd.org/gallery/presentations/martin/asiabsdcon2015/slides/index.html#/)<br />
   * To properly build a NetBSD binary using the NetBSD infrastructure on Linux host, see [🙈](https://stackoverflow.com/a/34914288/708807)
@@ -143,5 +160,7 @@ To build the NetBSD userland libraries / components for Big Endian ARM
   * [Building a Cross Compile toolchain in GNU/Linux for FreeBSD](http://marcelog.github.io/articles/cross_freebsd_compiler_in_linux.html)
   * [Crosscompiling NetBSD with `build.sh` - Official](https://www.netbsd.org/docs/guide/en/chap-build.html)
 
-## TODO
-- [ ] Add table of contents this markdown document
+<a href="todos"></a>
+
+## TODOs
+- [x] ~~~Add table of contents this markdown document~~~
