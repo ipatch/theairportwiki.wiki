@@ -30,8 +30,6 @@
 apt-get install build-essential flex libncurses-dev ncurses-base zlib1g-dev zlib1g git-core
 ```
 
----
-
 Giving [credit 💳](http://embeddedideation.com/2016/04/24/airport-hacking-update/) where credit is due.
 
 - download from the [NetBSD archives](ftp://ftp.netbsd.org/pub/NetBSD/NetBSD-archive/NetBSD-4.0/source/sets/).
@@ -84,21 +82,15 @@ to
 
 > evbarm/tools/arm--netbsdelf/lib/
 
+To build the NetBSD userland libraries / components for Big Endian ARM
+
+```fish
+./build.sh -U -u -m evbarm -a armeb release
+```
+
 <a href="random-notes"></a>
 
 ## Random Notes - In no particular order
-
-To unset an environment variable in BASH
-
-```shell
-unset <env-var>
-```
-
-**Ex**
-
-```shell
-unset HOST_CC
-```
 
 To install debootstrap on a Debian system.
 
@@ -127,38 +119,21 @@ To debootstrap a lenny system
 ```
 
 Presently, the above command is [yeilding](https://ghostbin.com/paste/hg8hy)
+
 ```diff
 + debootstrap --variant=buildd --no-check-gpg lenny /opt/chroot/lenny http://archive.debian.org/debian
 ```
+
 > Make sure to add `--variant=buildd` or else tools such as `apt-get` won't be installed.
-
-To start a docker container, and be placed into a `bash` prompt within the container
-```fish
-docker run -it --cap-add=SYS_ADMIN -v cross:/opt <hash> /bin/bash
-```
-
-To find the appropriate \<hash\> for a particular image you are trying to start / resume a session from,
- ```fish
-docker images
-```
-
-To build the NetBSD userland libraries / components for Big Endian ARM
-
-```fish
-./build.sh -U -u -m evbarm -a armeb release
-```
-
-> _hash_ is a random string of characters<br />
-> --cap-add=SYS_ADMIN should allow mounting of host file system directories within the chroot env
 
 <a href="useful-links"></a>
 
 ## Useful Links 🔗
-  * [Running ARM in Big Endian Mode](https://www.netbsd.org/gallery/presentations/martin/asiabsdcon2015/slides/index.html#/)<br />
-  * To properly build a NetBSD binary using the NetBSD infrastructure on Linux host, see [🙈](https://stackoverflow.com/a/34914288/708807)
-  * The FreeBSD manual page for crunchgen, see [🙈](https://www.freebsd.org/cgi/man.cgi?query=crunchgen&sektion=1)
-  * [Building a Cross Compile toolchain in GNU/Linux for FreeBSD](http://marcelog.github.io/articles/cross_freebsd_compiler_in_linux.html)
-  * [Crosscompiling NetBSD with `build.sh` - Official](https://www.netbsd.org/docs/guide/en/chap-build.html)
+- [Running ARM in Big Endian Mode](https://www.netbsd.org/gallery/presentations/martin/asiabsdcon2015/slides/index.html#/)<br />
+- To properly build a NetBSD binary using the NetBSD infrastructure on Linux host, see [🙈](https://stackoverflow.com/a/34914288/708807)
+- The FreeBSD manual page for crunchgen, see [🙈](https://www.freebsd.org/cgi/man.cgi?query=crunchgen&sektion=1)
+- [Building a Cross Compile toolchain in GNU/Linux for FreeBSD](http://marcelog.github.io/articles/cross_freebsd_compiler_in_linux.html)
+- [Crosscompiling NetBSD with `build.sh` - Official](https://www.netbsd.org/docs/guide/en/chap-build.html)
 
 <a href="todos"></a>
 
