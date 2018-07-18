@@ -1,8 +1,13 @@
-Welcome to the [theairportwiki.com](http://theairportwiki.com)! (_official GitHub wiki_)
+👋 Welcome to the [theairportwiki.com](http://theairportwiki.com)! **official GitHub wiki**
 
-_**Note**_ I'm in the process of moving bits and pieces from the old / legacy mediawiki site that presently resides at http://theairportwiki.com to GitHub.
-
+***Note*** I'm in the process of moving bits and pieces from the old / legacy mediawiki site that presently resides at http://theairportwiki.com to GitHub.
 
 ![stay frosty](https://media.giphy.com/media/SAyTeokg65jPy/giphy.gif)
 
 > stay frosty
+
+## TODOs
+- [ ] present a nag / modal box when a returning vistor visits legacy site letting them know the new address for the old site.
+- [ ] add a star gazer button to new wiki homepage
+- [ ] figure out CSS GitHub graphic in the upper right corner of the screen, ie. waggling tail thingy when hovering over the github mascot
+- [ ] do some research on how the Nintendo Switch guys got the Linux kernel running on the Nintendo Switch
