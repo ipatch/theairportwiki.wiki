@@ -14,3 +14,5 @@
 
 The above video is a short demo of an AirPort Express 2G router booting up through a screen session connected to a OSEPP FTDI board via USB to a mbp.
 
+For a line by line dump of the above boot sequence in a ASCII formatted txt document ie. log file [see](https://github.com/ipatch/theairportwiki/blob/master/airport-express-boot-script.log)
+
