@@ -13,7 +13,6 @@
 - [NetBSD Notes](NetBSD-Notes)
 - [Networking-Notes](Networking-Notes)
 - [QEMU Notes](QEMU-Notes)
-- [Working with minicom Notes](Working-with-minicom-Notes)
 - [macOS & GNU/Linux Notes](macOS-linux-Notes)
 - [Working with Binaries](working-with-binaries-Notes)
 
