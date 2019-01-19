@@ -1,32 +1,34 @@
-<a href="contents"></a>
+<a id="contents"></a>
 
 ## Contents
+
 - [Building a cross compile toolchain for MIPS BE](#build-cc-toolchain-for-mips-be)
 - [Useful packages to install on the host system `Debian Lenny` before trying to build the NetBSD tools](#debian-lenny-build-netbsd-tools)
 - [Random Notes](#random-notes)
 - [Useful Links](#useful-links)
 - [TODOs](#todos)
 
-<a href="build-cc-toolchain-for-mips-be"></a>
+<a id="build-cc-toolchain-for-mips-be"></a>
 
 ## Building a cross compile toolchain for MIPS Big Endian
 
-```fish
+```sh
 ./build.sh -a mipseb -m evbmips -j8 tools
 ./build.sh -a mipseb -m evbmips -j8 distribution
 ```
 
-**Update January 8 2018**
+<strong>Update January 8 2018</strong>
+
 <details close>
 <summary>Making progress 📸</summary>
 <img src="https://raw.githubusercontent.com/wiki/ipatch/theairportwiki/lib/netbsd4-built-tools-for-amd64.png" alt="amd64 tools for netbsd4">
 </details>
 
-<a href="debian-lenny-build-netbsd-tools"></a>
+<a id="debian-lenny-build-netbsd-tools"></a>
 
 ## Useful packages to install on the host system `Debian Lenny` before trying to build the NetBSD tools
 
-```
+```sh
 apt-get install build-essential flex libncurses-dev ncurses-base zlib1g-dev zlib1g git-core
 ```
 
@@ -39,6 +41,7 @@ Giving [credit 💳](http://embeddedideation.com/2016/04/24/airport-hacking-upda
 - [syssrc](ftp://ftp.netbsd.org/pub/NetBSD/NetBSD-archive/NetBSD-4.0/source/sets/syssrc.tgz)
 
 - extract them all
+
 <details>
 <summary>A little bash magic 🎩</summary>
 <pre>
@@ -53,11 +56,12 @@ done
 
 The below example is for building a toolchain that will compile binaries for ARM little endian.
 
-```
+```sh
 ./build.sh -U -u -a arm -m evbarm -D ../../evbarm/dest/ -O ../../evbarm/obj/ -R ../../evbarm/release/ -T ../../evbarm/tools/ tools
 ```
 
 Some useful tidbits about the above command,
+
 - -U Set MKUNPRIVED=yes.
 - -u Set MKUPDATE=yes.
 - -a arch   Set the value of MACHINE_ARCH to arch.
@@ -70,7 +74,7 @@ Some useful tidbits about the above command,
 
 Once the tools have been built, the userspace can be built with the below command.
 
-```
+```sh
 ./build.sh -U -u -a arm -m evbarm -D ../../evbarm/dest/ -O ../../evbarm/obj/ -R ../../evbarm/release/ -T ../../evbarm/tools/ release
 ```
 
@@ -84,13 +88,13 @@ to
 
 To build the NetBSD userland libraries / components for Big Endian ARM
 
-```fish
+```sh
 ./build.sh -U -u -m evbarm -a armeb release
 ```
 
-<a href="random-notes"></a>
+<a id="random-notes"></a>
 
-## Random Notes - In no particular order
+## Random Notes > In no particular order
 
 To install debootstrap on a Debian system.
 
@@ -104,7 +108,7 @@ To search for a particular package on the apt-get registry
 apt-cache search <package_name>
 ```
 
-**Ex**
+<strong>Ex</strong>
 
 ```shell
 apt-cache search debootstrap
@@ -126,16 +130,18 @@ Presently, the above command is [yeilding](https://ghostbin.com/paste/hg8hy)
 
 > Make sure to add `--variant=buildd` or else tools such as `apt-get` won't be installed.
 
-<a href="useful-links"></a>
+<a id="useful-links"></a>
 
 ## Useful Links 🔗
+
 - [Running ARM in Big Endian Mode](https://www.netbsd.org/gallery/presentations/martin/asiabsdcon2015/slides/index.html#/)<br />
 - To properly build a NetBSD binary using the NetBSD infrastructure on Linux host, see [🙈](https://stackoverflow.com/a/34914288/708807)
 - The FreeBSD manual page for crunchgen, see [🙈](https://www.freebsd.org/cgi/man.cgi?query=crunchgen&sektion=1)
 - [Building a Cross Compile toolchain in GNU/Linux for FreeBSD](http://marcelog.github.io/articles/cross_freebsd_compiler_in_linux.html)
 - [Crosscompiling NetBSD with `build.sh` - Official](https://www.netbsd.org/docs/guide/en/chap-build.html)
 
-<a href="todos"></a>
+<a id="todos"></a>
 
 ## TODOs
-- [x] ~~~Add table of contents this markdown document~~~
+
+- [x] ~~Add table of contents this markdown document~~
