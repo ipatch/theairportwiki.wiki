@@ -19,6 +19,7 @@
 - [flashrom](https://www.flashrom.org/Flashrom)
 - [Linux memory analysis tools](https://www.cyberciti.biz/programming/linux-memory-forensics-analysis-tools/)
 - [Unicorn - CPU emulator](http://www.unicorn-engine.org/)
+- [**cyberciti.biz** > Convert Hexadecimal to Decimal Number](https://www.cyberciti.biz/faq/linux-unix-convert-hex-to-decimal-number/)
 
 ### Bus Pirate
 
