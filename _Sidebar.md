@@ -9,7 +9,6 @@
 
 - [Building A Cross Compile NetBSD toolchain](building-a-cross-compile-NetBSD-toolchain-Notes)
 - [Docker Notes](docker-Notes)
-- [Debian Lenny Notes](Debian-Lenny-Notes)
 - [IRC Maintenance Notes](IRC-maintenance-Notes)
 - [NetBSD Notes](NetBSD-Notes)
 - [Networking Notes](Networking-Notes)
