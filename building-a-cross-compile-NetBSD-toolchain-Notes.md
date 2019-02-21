@@ -122,8 +122,6 @@ To debootstrap a lenny system
 - debootstrap --no-check-gpg lenny /opt/chroot/lenny http://archive.debian.org/debian
 ```
 
-Presently, the above command is [yeilding](https://ghostbin.com/paste/hg8hy)
-
 ```diff
 + debootstrap --variant=buildd --no-check-gpg lenny /opt/chroot/lenny http://archive.debian.org/debian
 ```
