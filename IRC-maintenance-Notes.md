@@ -121,7 +121,7 @@ To add someone to a channel's access list (helps with management of permissions 
 
 To revoke a user's access to a channel
 
-```
+```irc
 /msg chanserv access #theairportwiki del <account name>
 ```
 
