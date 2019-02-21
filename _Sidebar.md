@@ -11,7 +11,6 @@
 - [Docker Notes](docker-Notes)
 - [Debian Lenny Notes](Debian-Lenny-Notes)
 - [IRC Maintenance Notes](IRC-maintenance-Notes)
-- [InfoSec Notes](Infosec-Notes)
 - [NetBSD Notes](NetBSD-Notes)
 - [Networking Notes](Networking-Notes)
 - [QEMU Notes](QEMU-Notes)
