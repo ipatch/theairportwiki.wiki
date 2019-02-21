@@ -13,7 +13,7 @@
 - [IRC Maintenance Notes](IRC-maintenance-Notes)
 - [InfoSec Notes](Infosec-Notes)
 - [NetBSD Notes](NetBSD-Notes)
-- [Networking-Notes](Networking-Notes)
+- [Networking Notes](Networking-Notes)
 - [QEMU Notes](QEMU-Notes)
 - [macOS & GNU/Linux Notes](macOS-linux-Notes)
 
