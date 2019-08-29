@@ -6,6 +6,20 @@
 
 > stay frosty
 
+## Working with airpyrt-tools
+
+```shell
+https://github.com/x56/airpyrt-tools
+```
+
+- ❗️ **airpyrt-tools** requires the **Base Station Password** and **NOT** a wifi WEP/WPA password to communicate with the device. The **Base Station Password** is also required for logging into the device if SSH is enabled.
+
+The **Base Station Password** can be modified using **AirPort Utility** on macOS or possibly even iOS if a device is present.
+
+### airpyrt-tools > troubleshooting
+
+
+
 <a id="useful-links"></a>
 
 ## Useful Links
