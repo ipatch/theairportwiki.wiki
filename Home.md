@@ -16,6 +16,10 @@ https://github.com/x56/airpyrt-tools
 
 The **Base Station Password** can be modified using **AirPort Utility** on macOS or possibly even iOS if a device is present.
 
+## General Apple AirPort Notes
+
+### Working with AirPort Utility.app settings
+
 <a id="useful-links"></a>
 
 ## Useful Links
