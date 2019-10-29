@@ -24,6 +24,12 @@ The below image display where the different disk settings can be changed within 
 
 ![AirPort Utility secure disk settings](https://raw.githubusercontent.com/wiki/ipatch/theairportwiki/lib/airport-utiliti-disks-secure-shared-disks-settings.png)
 
+#### Gotchas
+
+From my personal use case, I was using a Time Capsule disk which appeared to be formatted with a FAT32 partition judging by how the file permissions were set, ie. _777_.  That said when using _Finder.app_ to mount the disk macOS is using some sort afp over TCP/IP protocol to mount the disk.  ❗️ When I changes the **Secure Sharded Disks** setting from one of the three options, all the files on the disk were no longer browsable from either _Finder.app_ or a CLI.  This happens when I set the disk to use a **With a disk password**, and the problem I am running into is I can not connect to the disk with a _SMB_ protocol unless I change the setting to **With accounts**.  ❗️ When I change to that setting however, the browsable files that were accessible are no longer accessible via a GUI or CLI.  In order to browse the file contents of the disk I have to change back from **With accounts** to **With a disk password**
+
+- [ ] **TODO** is it possible to change the above setting and still browse the existing files on the disk?
+
 <a id="useful-links"></a>
 
 ## Useful Links
