@@ -8,7 +8,7 @@
 ## Tooling
 
 - [Building A Cross Compile NetBSD toolchain](building-a-cross-compile-NetBSD-toolchain-Notes)
-- [Building A Cross Compile NetBDD toolchain for newer armv6 devices](build-a-cross-compile-NetBSD-toolchain-armv6-Notes)
+- [Building A Cross Compile NetBDD toolchain for newer armv7/NetBSD 6 devices](build-a-cross-compile-NetBSD-toolchain-armv6-Notes)
 - [Docker Notes](docker-Notes)
 - [IRC Maintenance Notes](IRC-maintenance-Notes)
 - [NetBSD Notes](NetBSD-Notes)
