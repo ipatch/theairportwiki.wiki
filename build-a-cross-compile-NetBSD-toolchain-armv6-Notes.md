@@ -384,3 +384,4 @@ To debootstrap a lenny system
 - [x] ~~Add table of contents this markdown document~~
 - [ ] Document how to compile and install pkgsrc specific packages.
 - [ ] Contribute with running packages.
+- [ ] Maybe create one page for each step, but with specific instructions for all device kinds... 
