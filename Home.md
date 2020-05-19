@@ -36,6 +36,7 @@ From my personal use case, I was using a Time Capsule disk which appeared to be 
 
 - [apple > reset airport device](https://support.apple.com/en-us/HT201945)
 - [apple > 7.8.1 security update](https://support.apple.com/en-us/HT210091)
+- [sparkfun > RF Connector Buying Guide](https://www.sparkfun.com/pages/RF_Conn_Guide)
 
 ## TODOs
 
