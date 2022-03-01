@@ -43,4 +43,7 @@ The above mentioned app can be found in below location.
 
 ## Useful Links
 
-- [mounting a Time Capsule & backing up with rsync](http://derekdevries.com/2008/04/05/syncing-to-time-capsule-from-terminal/)
+- [~~mounting a Time Capsule & backing up with rsync~~][ul.lnk1] 🤕🔗
+
+
+[ul.lnk1]: <http://derekdevries.com/2008/04/05/syncing-to-time-capsule-from-terminal/>
