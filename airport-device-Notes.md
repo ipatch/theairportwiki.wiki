@@ -43,7 +43,9 @@ The above mentioned app can be found in below location.
 
 ## Useful Links
 
+- [**ask different**, question about disabling SMB signing mechanism][ul.lnk2]
 - [~~mounting a Time Capsule & backing up with rsync~~][ul.lnk1] 🤕🔗
 
 
 [ul.lnk1]: <http://derekdevries.com/2008/04/05/syncing-to-time-capsule-from-terminal/>
+[ul.lnk2]: <https://apple.stackexchange.com/questions/401926/a-way-to-disable-the-smb-signing-mechanism-at-the-apple-time-capsule>
