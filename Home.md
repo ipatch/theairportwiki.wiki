@@ -34,12 +34,19 @@ From my personal use case, I was using a Time Capsule disk which appeared to be 
 
 ## Useful Links
 
+**march 30, 2022**
+
+- [bpjtag, use a bus pirate as a jtag interface device][ul1]
+- [**github** HairyDairyMaid WRT54G Debrick Utility][ul2]
+
 - [appleinsider.com / exploring time capsule: theoretical speed vs practical throughput][lnk1]
 - [apple / reset airport device](https://support.apple.com/en-us/HT201945)
 - [apple / 7.8.1 security update](https://support.apple.com/en-us/HT210091)
 - [sparkfun / RF Connector Buying Guide](https://www.sparkfun.com/pages/RF_Conn_Guide)
 
 [lnk1]: <https://appleinsider.com/articles/08/03/28/exploring_time_capsule_theoretical_speed_vs_practical_throughput>
+[ul1]: <https://github.com/notch/bpjtag>
+[ul2]: <https://github.com/trinitronx/HairyDairyMaid_WRT54G_Debrick_Utility>
 
 
 ## TODOs
