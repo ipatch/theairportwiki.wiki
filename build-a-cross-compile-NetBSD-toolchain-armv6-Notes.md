@@ -43,10 +43,10 @@ export LDFLAGS="-z muldefs"
 
 echo Check if pkg sets are present
 mkdir -p netbsd/${RELEASE}/pkgs
-for i in gnusrc sharesrc src syssrc; do
+for i in gnusrc sharesrc src syssrc xsrc; do
         if [ ! -f netbsd/${RELEASE}/pkgs/${i}.tgz ] ; then
-                echo Downloading ${i}.tgz from http://ftp.netbsd.org/pub/NetBSD/NetBSD-${RELEASE}/source/sets
-                (cd netbsd/${RELEASE}/pkgs && lftp -c "pget http://ftp.netbsd.org/pub/NetBSD/NetBSD-${RELEASE}/source/sets/${i}.tgz")
+                echo Downloading ${i}.tgz from http://archive.netbsd.org/pub/NetBSD-archive/NetBSD-${RELEASE}/source/sets
+                (cd netbsd/${RELEASE}/pkgs && lftp -c "pget http://archive.netbsd.org/pub/NetBSD-archive/NetBSD-${RELEASE}/source/sets/${i}.tgz")
         fi
 done
 
