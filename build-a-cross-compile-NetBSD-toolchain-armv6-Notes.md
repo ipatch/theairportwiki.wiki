@@ -278,6 +278,8 @@ The resulting binaries are now available in the repository:
 ## TODOs
 
 - [x] ~~Add table of contents this markdown document~~
+- [x] ~~Fix the links to point to NetBSD archive~~
 - [ ] Document how to compile and install pkgsrc specific packages.
+- [ ] Update to current version of PKGSRC 
 - [ ] Contribute with running packages.
 - [ ] Maybe create one page for each step, but with specific instructions for all device kinds... 
